@@ -3,6 +3,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 mountpoints:
+<<<<<<< HEAD
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
@@ -20,3 +21,6 @@ mountpoints:
 mountpoints:
   /: https://drive.google.com/drive/folders/1h9lePvsFGSOFq1KGgV-_dmCXjzsCDJZU?usp=drive_link
 >>>>>>> c1c4aa7 (updated fstab yml)
+=======
+  /: https://drive.google.com/drive/folders/1h9lePvsFGSOFq1KGgV-_dmCXjzsCDJZU?usp=drive_link
+>>>>>>> 444d3a8 (updated fstab yml)
